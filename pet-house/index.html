@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#d62828">
+<title>Pet House | Malatya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
+body{margin:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) calc(88px + env(safe-area-inset-bottom,0px)) env(safe-area-inset-left,0px);background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:20;border-radius:6px}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 8px)}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{text-wrap:pretty;margin:0}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-weight:inherit}
+td,th,.num{font-variant-numeric:tabular-nums}
+ul{list-style:none;margin:0;padding:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:2px solid var(--accent);border-radius:var(--r,10px);color:var(--accent);background:transparent}
+.btn.fill{background:var(--accent);color:var(--on-accent)}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{filter:brightness(.94)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.dock .btn{flex:1}
+.demo{font-size:.8rem;text-align:center;padding:7px 14px;background:var(--ink);color:var(--bg)}
+@media (min-width:900px){.dock{display:none}body{padding-bottom:env(safe-area-inset-bottom,0px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--bg:#ffffff;--ink:#1a1a1a;--accent:#d62828;--on-accent:#fff;--line:#e6e6e6;--body:'Poppins',system-ui,sans-serif;--r:8px;color-scheme:light}
+.demo{background:#1a1a1a;color:#fff}
+.layout{display:block}
+.panel{background:#d62828;color:#fff;padding:36px 22px 32px}
+.panel .where{opacity:.9;margin-bottom:10px}
+.panel h1{font-weight:700;font-size:clamp(2.6rem,11vw,4rem);line-height:1;letter-spacing:-.02em}
+.panel .tag{margin-top:14px;font-size:1.05rem;max-width:28ch}
+.status{margin-top:18px;font-weight:600}
+.panel .btn{border-color:#fff;color:#fff}
+.panel .btn.fill{background:#fff;color:#d62828}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.content{padding:8px 22px 40px;max-width:760px}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+h2{font-weight:700;font-size:1.5rem;margin-bottom:16px}
+.prods{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.prods li{border:1.5px solid var(--ink);border-radius:8px;padding:18px 14px;font-weight:600;min-height:84px;display:flex;align-items:flex-end}
+.feats li{padding:14px 0;border-top:1px solid var(--line)}
+.feats li:first-child{border-top:0;padding-top:0}
+.feats strong{display:block;color:var(--accent)}
+.feats span{color:#444}
+.hours th,.hours td{padding:11px 0;border-bottom:1px solid var(--line)}
+.hours td{text-align:right}
+tr.today th,tr.today td{color:var(--accent);font-weight:700}
+.rate{margin-top:10px;color:#444}
+.contact p{margin-bottom:10px}
+.btn.dark{border-color:#1a1a1a;color:#1a1a1a}
+footer{padding:20px 22px 40px;color:#666;font-size:.88rem}
+@media (min-width:900px){
+ .layout{display:grid;grid-template-columns:380px 1fr;min-height:100vh}
+ .panel{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:48px 40px}
+ .content{padding:32px 56px 48px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#icerik">Ana İçeriğe Geç</a>
+<div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
+<div class="layout">
+<header class="panel">
+<p class="where">Yeşilyurt, Malatya</p>
+<h1 translate="no">Pet House</h1>
+<p class="tag">Orijinal, markalı ve son kullanma tarihi uzun ürünler.</p>
+<p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri yanda</p>
+<div class="cta"><a class="btn fill" href="tel:+905068663934">Hemen Ara</a><a class="btn" href="https://wa.me/905068663934" rel="noopener">WhatsApp’tan Yaz</a></div>
+</header>
+<div>
+<main id="icerik" class="content">
+<section><h2>Raflarımız</h2><ul class="prods"><li>Markalı kedi mamaları</li><li>Markalı köpek mamaları</li><li>Ödül ve atıştırmalıklar</li><li>Bakım ve hijyen</li><li>Aksesuar</li><li>Oyuncak</li></ul></section>
+<section><h2>Neden Pet House?</h2><ul class="feats"><li><strong>Orijinal markalı ürünler</strong><span>Royal Canin gibi markalarda doğrulanabilir orijinal ürün.</span></li><li><strong>Sipariş imkanı</strong><span>İstediğiniz ürün kısa sürede getirtilir.</span></li><li><strong>Temiz ve ferah mağaza</strong><span>Rahatça gezip bilgi alabilirsiniz.</span></li></ul></section>
+<section><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>08:00 – 21:00</td></tr><tr data-day="2"><th scope="row">Salı</th><td>08:00 – 21:00</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>08:00 – 21:00</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>08:00 – 21:00</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>08:00 – 21:00</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>08:00 – 21:00</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>10:00 – 19:00</td></tr></tbody></table></section>
+<section class="contact"><h2>İletişim</h2><p>İnönü Mah., Abdulkadir Erişi Cad. 6B/A, Yeşilyurt / Malatya</p><p class="num">Tel: <a href="tel:+905068663934">0506 866 39 34</a></p><p class="rate"></p>
+<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=6925718248833923436" rel="noopener">Yol Tarifi Al</a></div></section>
+</main>
+<footer translate="no">Pet House · Yeşilyurt, Malatya</footer>
+</div>
+</div>
+<nav class="dock" aria-label="Hızlı İletişim">
+<a class="btn fill" href="tel:+905068663934">Hemen Ara</a>
+<a class="btn" href="https://wa.me/905068663934" rel="noopener">WhatsApp’tan Yaz</a>
+</nav><script>
+var S=[[600, 1140], [480, 1260], [480, 1260], [480, 1260], [480, 1260], [480, 1260], [480, 1260]];
+function fmt(m){var h=Math.floor(m/60)%24,mm=m%60;return (h<10?"0":"")+h+":"+(mm<10?"0":"")+mm}
+try{
+ var p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Istanbul",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+ var g={};p.forEach(function(x){g[x.type]=x.value});
+ var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+ var d=map[g.weekday],now=parseInt(g.hour,10)*60+parseInt(g.minute,10);
+ var row=document.querySelector('[data-day="'+d+'"]');if(row)row.className="today";
+ var t=S[d],open=t&&now>=t[0]&&now<t[1],msg;
+ if(open){msg=(t[0]===0&&t[1]===1440)?"Şu an açık · 24 saat":"Şu an açık · kapanış "+fmt(t[1]);}
+ else{var nx=null,off=0;
+  if(t&&now<t[0]){nx=t[0];off=0}else{for(var i=1;i<=7;i++){var dd=(d+i)%7;if(S[dd]){nx=S[dd][0];off=i;break}}}
+  msg="Şu an kapalı"+(nx!==null?" · açılış "+(off===0?"bugün ":off===1?"yarın ":"")+fmt(nx):"");}
+ var el=document.getElementById("status");
+ if(el){el.textContent=msg;el.className="status "+(open?"on":"off")}
+}catch(e){}
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#eef3f8">
+<title>World Petshop | Malatya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
+body{margin:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) calc(88px + env(safe-area-inset-bottom,0px)) env(safe-area-inset-left,0px);background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:20;border-radius:6px}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 8px)}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{text-wrap:pretty;margin:0}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-weight:inherit}
+td,th,.num{font-variant-numeric:tabular-nums}
+ul{list-style:none;margin:0;padding:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:2px solid var(--accent);border-radius:var(--r,10px);color:var(--accent);background:transparent}
+.btn.fill{background:var(--accent);color:var(--on-accent)}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{filter:brightness(.94)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.dock .btn{flex:1}
+.demo{font-size:.8rem;text-align:center;padding:7px 14px;background:var(--ink);color:var(--bg)}
+@media (min-width:900px){.dock{display:none}body{padding-bottom:env(safe-area-inset-bottom,0px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--bg:#eef3f8;--ink:#0b1f33;--accent:#0b63ce;--on-accent:#fff;--line:#b9c8d8;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--r:0px;color-scheme:light}
+body{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px;background-color:var(--bg)}
+.demo{background:#0b63ce;color:#fff;font-family:var(--mono)}
+.wrap{max-width:1040px;margin:0 auto;padding:22px}
+.grid{display:grid;gap:14px}
+.tile{background:#fff;border:1.5px solid var(--ink);padding:20px}
+.lbl{font-family:var(--mono);font-size:.78rem;color:#46607a;display:block;margin-bottom:10px}
+h1{font-weight:700;font-size:clamp(2.4rem,9vw,4.4rem);line-height:1;letter-spacing:-.03em}
+h2{font-size:1.1rem;font-weight:700;margin-bottom:12px}
+.tag{margin-top:14px;font-size:1.1rem}
+.status{font-family:var(--mono);font-size:.95rem}
+.status.on{color:#0a7a3c}.status.off{color:#b3261e}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.feats li{padding:10px 0;border-top:1px solid var(--line)}
+.feats li:first-child{border-top:0;padding-top:0}
+.feats strong{display:block}
+.feats span{color:#3a5068;font-size:.95rem}
+.prods li{font-family:var(--mono);font-size:.9rem;padding:6px 0;border-top:1px solid var(--line)}
+.prods li:first-child{border-top:0}
+.hours th,.hours td{padding:7px 0;font-size:.95rem;border-top:1px solid var(--line)}
+.hours tr:first-child th,.hours tr:first-child td{border-top:0}
+.hours td{text-align:right;font-family:var(--mono)}
+tr.today th,tr.today td{color:var(--accent);font-weight:700}
+.rate{font-family:var(--mono);font-size:.9rem;margin-top:10px}
+footer{font-family:var(--mono);font-size:.8rem;padding:18px 0 30px;color:#46607a}
+@media (min-width:900px){
+ .grid{grid-template-columns:repeat(6,1fr)}
+ .t-name{grid-column:span 4;grid-row:span 2;padding:36px}
+ .t-status{grid-column:span 2}
+ .t-hours{grid-column:span 2;grid-row:span 2}
+ .t-feats{grid-column:span 2}
+ .t-prods{grid-column:span 2}
+ .t-contact{grid-column:span 4}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#icerik">Ana İçeriğe Geç</a>
+<div class="demo">ÖRNEK TASARIM · İÇERİK DÜKKANINIZA GÖRE HAZIRLANIR</div>
+<div class="wrap">
+<main id="icerik" class="grid">
+<header class="tile t-name"><span class="lbl">Battalgazi, Malatya</span><h1 translate="no">World Petshop</h1><p class="tag">Şehrin kalbinde, geç saate kadar açık.</p>
+<div class="cta"><a class="btn fill" href="tel:+905520065648">Hemen Ara</a><a class="btn" href="https://wa.me/905520065648" rel="noopener">WhatsApp’tan Yaz</a></div></header>
+<section class="tile t-status"><span class="lbl">Durum</span><p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri yanda</p></section>
+<section class="tile t-hours"><span class="lbl">Saatler</span><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>09:00 – 22:00</td></tr><tr data-day="2"><th scope="row">Salı</th><td>09:00 – 22:00</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>09:00 – 22:00</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>09:00 – 22:00</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>09:00 – 22:00</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>09:00 – 22:00</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>09:00 – 22:00</td></tr></tbody></table></section>
+<section class="tile t-feats"><span class="lbl">Neden</span><h2>Neden Biz?</h2><ul class="feats"><li><strong>Merkezi konum</strong><span>Emeksiz Caddesi’nde, kolayca ulaşabileceğiniz bir yerde.</span></li><li><strong>Deneyimli ekip</strong><span>Sorularınızı bilgiyle ve ilgiyle yanıtlarız.</span></li><li><strong>Geç saate kadar açık</strong><span>Her gün 22:00’ye kadar hizmetinizdeyiz.</span></li></ul></section>
+<section class="tile t-prods"><span class="lbl">Katalog</span><h2>Ürünler</h2><ul class="prods"><li>Mama çeşitleri</li><li>Bakım ve hijyen</li><li>Oyuncak ve aksesuar</li><li>Kafes ve yatak</li><li>Sağlık ürünleri</li><li>Tasma ve kılıf</li></ul></section>
+<section class="tile t-contact"><span class="lbl">Konum</span><h2>İletişim</h2><p>Cevherizade Mah., Emeksiz Cad. No:87, Battalgazi / Malatya</p><p class="num" style="margin-top:8px">Tel: <a href="tel:+905520065648">0552 006 56 48</a></p><p class="rate"></p>
+<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=12049915640061069466" rel="noopener">Yol Tarifi Al</a></div></section>
+</main>
+<footer translate="no">World Petshop · Battalgazi, Malatya</footer>
+</div>
+<nav class="dock" aria-label="Hızlı İletişim">
+<a class="btn fill" href="tel:+905520065648">Hemen Ara</a>
+<a class="btn" href="https://wa.me/905520065648" rel="noopener">WhatsApp’tan Yaz</a>
+</nav><script>
+var S=[[540, 1320], [540, 1320], [540, 1320], [540, 1320], [540, 1320], [540, 1320], [540, 1320]];
+function fmt(m){var h=Math.floor(m/60)%24,mm=m%60;return (h<10?"0":"")+h+":"+(mm<10?"0":"")+mm}
+try{
+ var p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Istanbul",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+ var g={};p.forEach(function(x){g[x.type]=x.value});
+ var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+ var d=map[g.weekday],now=parseInt(g.hour,10)*60+parseInt(g.minute,10);
+ var row=document.querySelector('[data-day="'+d+'"]');if(row)row.className="today";
+ var t=S[d],open=t&&now>=t[0]&&now<t[1],msg;
+ if(open){msg=(t[0]===0&&t[1]===1440)?"Şu an açık · 24 saat":"Şu an açık · kapanış "+fmt(t[1]);}
+ else{var nx=null,off=0;
+  if(t&&now<t[0]){nx=t[0];off=0}else{for(var i=1;i<=7;i++){var dd=(d+i)%7;if(S[dd]){nx=S[dd][0];off=i;break}}}
+  msg="Şu an kapalı"+(nx!==null?" · açılış "+(off===0?"bugün ":off===1?"yarın ":"")+fmt(nx):"");}
+ var el=document.getElementById("status");
+ if(el){el.textContent=msg;el.className="status "+(open?"on":"off")}
+}catch(e){}
+</script>
+</body>
+</html>
