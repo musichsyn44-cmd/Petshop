@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#eaf6f4">
+<meta name="theme-color" content="#0b7a90">
 <title>Tuana Petshop | Malatya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
@@ -34,57 +34,105 @@ ul{list-style:none;margin:0;padding:0}
 .demo{font-size:.8rem;text-align:center;padding:7px 14px;background:var(--ink);color:var(--bg)}
 @media (min-width:900px){.dock{display:none}body{padding-bottom:env(safe-area-inset-bottom,0px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
-:root{--bg:#eaf6f4;--ink:#10322a;--accent:#1d6f3a;--on-accent:#fff;--line:#c6e1da;--sky:#87ceeb;--body:'Raleway',system-ui,sans-serif;--head:'Lora',Georgia,serif;--r:22px;color-scheme:light}
-body{background:linear-gradient(180deg,#d5ecf3 0,#eaf6f4 420px,#f3f9ee 100%);position:relative}
-.demo{background:#1d6f3a;color:#fff}
-.blob{position:absolute;z-index:0;pointer-events:none;background:rgba(135,206,235,.35)}
-.b1{top:70px;right:-90px;width:280px;height:240px;border-radius:60% 40% 55% 45% / 50% 60% 40% 50%}
-.b2{top:420px;left:-120px;width:300px;height:260px;border-radius:45% 55% 40% 60% / 55% 45% 60% 40%;background:rgba(29,111,58,.12)}
-.wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:0 20px}
-.hero{padding:56px 0 30px}
-.where{font-weight:600;color:#3d6a5c;margin-bottom:10px}
-h1{font-family:var(--head);font-weight:700;font-size:clamp(2.7rem,11vw,4.6rem);line-height:1.02;letter-spacing:-.01em}
-.tag{margin-top:14px;font-size:1.15rem;max-width:30ch;color:#24544a}
-.status{display:inline-block;margin-top:18px;background:#fff;padding:8px 18px;border-radius:999px;font-weight:700;box-shadow:0 8px 32px rgba(0,0,0,.08)}
-.status.on{color:#17632f}.status.off{color:#a3261e}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.btn{border-radius:999px}
-section{background:#fff;padding:26px 24px;margin-bottom:16px;box-shadow:0 8px 32px rgba(0,0,0,.08)}
-section:nth-of-type(odd){border-radius:28px 20px 32px 22px}
-section:nth-of-type(even){border-radius:20px 32px 22px 28px}
-h2{font-family:var(--head);font-weight:700;font-size:1.5rem;margin-bottom:14px}
-.feats li{padding:12px 0;border-top:1px solid var(--line)}
-.feats li:first-child{border-top:0;padding-top:0}
-.feats strong{display:block;font-family:var(--head);font-size:1.1rem}
-.feats span{color:#3d6a5c}
-.prods{display:flex;flex-wrap:wrap;gap:10px}
-.prods li{background:#e4f3f1;padding:10px 18px;border-radius:24px 18px 26px 16px;font-weight:600}
-.hours th,.hours td{padding:11px 0;border-top:1px solid var(--line)}
+.art{position:relative;aspect-ratio:420/380;width:100%}.art .scene{width:100%;height:100%;display:block}.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+:root{--bg:#f2fafb;--ink:#0b3340;--accent:#0b7a90;--on-accent:#fff;--line:#cfe7ec;--body:'Quicksand',system-ui,sans-serif;--r:999px;color-scheme:light}
+.demo{background:#06424f;color:#d9f6ff}
+.deep{background:linear-gradient(180deg,#0b7a90 0,#12a3b8 60%,#2cc2d6 100%);color:#fff;border-radius:0 0 50% 50%/0 0 46px 46px;padding-bottom:34px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:700;font-size:1.3rem}
+.links{display:none}
+.hero{display:grid;gap:8px;padding:8px 0}
+.hero .art{max-width:440px;margin:0 auto;border-radius:36px;overflow:hidden}
+.where{font-weight:700;opacity:.9}
+h1{font-weight:700;font-size:clamp(2.6rem,11vw,4.6rem);line-height:1;margin:6px 0 10px}
+.tag{font-size:1.15rem;max-width:30ch}
+.status{display:inline-block;margin-top:14px;background:rgba(255,255,255,.95);color:#0b3340;border-radius:999px;padding:8px 16px;font-weight:700}
+.status.on{color:#0a6a30}.status.off{color:#a3261e}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.deep .btn{border-color:#fff;color:#fff}.deep .btn.fill{background:#fff;color:#0b7a90}
+h2{font-weight:700;font-size:1.7rem;margin:38px 0 16px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cat{background:#fff;border-radius:28px 20px 30px 22px;padding:16px;text-align:center;box-shadow:0 8px 28px rgba(11,122,144,.12)}
+.cat:nth-child(even){border-radius:20px 30px 22px 28px}
+.cat .ico{display:grid;place-items:center;height:92px;margin-bottom:6px}.cat svg{width:78px;height:78px}
+.cat .nm{font-weight:700;line-height:1.2;display:block}
+.usp{display:grid;gap:12px}
+.usp li{background:#e1f4f7;border-radius:26px 18px 28px 20px;padding:18px 20px}
+.usp strong{display:block;font-size:1.15rem;color:var(--accent)}.usp span{color:#2f5d69}
+.two{display:grid;gap:16px;margin-top:38px}
+.card{background:#fff;border-radius:30px 22px 32px 24px;padding:24px;box-shadow:0 8px 28px rgba(11,122,144,.12)}
+.card h2{margin:0 0 12px;font-size:1.4rem}
+.hours th,.hours td{padding:10px 0;border-top:1px solid var(--line)}
 .hours tr:first-child th,.hours tr:first-child td{border-top:0}
-.hours td{text-align:right;font-weight:600}
-tr.today th,tr.today td{color:var(--accent);font-weight:700}
-.rate{margin-top:12px;font-weight:600;color:#24544a}
-.contact p{margin-bottom:10px}
-footer{position:relative;z-index:1;text-align:center;padding:10px 0 36px;color:#3d6a5c;font-size:.9rem}
+.hours td{text-align:right;font-weight:700}
+tr.today th,tr.today td{color:var(--accent)}
+.rate{font-weight:700;margin-top:8px;color:var(--accent)}.contact p{margin-bottom:8px}
+footer{padding:26px 0 40px;color:#2f5d69;font-size:.9rem;text-align:center}
+@media (min-width:900px){.links{display:flex;gap:26px;font-weight:700}.links a{text-decoration:none}
+ .hero{grid-template-columns:1.05fr .95fr;align-items:center;padding:14px 0 10px}.hero .art{margin:0;max-width:none}
+ .cats{grid-template-columns:repeat(3,1fr)}.usp{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 </style>
 </head>
-<body>
-<a class="skip" href="#icerik">Ana İçeriğe Geç</a><div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
-<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
-<div class="wrap">
-<header class="hero"><p class="where">Battalgazi, Malatya</p><h1 translate="no">Tuana Petshop</h1><p class="tag">Sağlıklı hayvanlar, temiz ortam ve makul fiyat.</p>
+<body><a class="skip" href="#icerik">Ana İçeriğe Geç</a><div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
+<div class="deep"><div class="wrap">
+<header class="top"><span class="brand" translate="no">Tuana Petshop</span><nav class="links" aria-label="Sayfa Bölümleri"><a href="#urunler">Ürünler</a><a href="#saatler">Saatler</a><a href="#iletisim">İletişim</a></nav><a class="btn fill" href="tel:+905453273411">Ara</a></header>
+<div class="hero"><div><p class="where">Battalgazi, Malatya</p><h1 translate="no">Tuana Petshop</h1><p class="tag">Sağlıklı hayvanlar, temiz ortam ve makul fiyat.</p>
 <p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri aşağıda</p>
-<div class="cta"><a class="btn fill" href="tel:+905453273411">Hemen Ara</a><a class="btn" href="https://wa.me/905453273411" rel="noopener">WhatsApp’tan Yaz</a></div></header>
-<main id="icerik">
-<section><h2>Neden Tuana?</h2><ul class="feats"><li><strong>Sağlıklı canlılar</strong><span>Hayvanlar bakımlı ve sağlıklı olarak teslim edilir.</span></li><li><strong>Balık ve akvaryum</strong><span>Canlı balıklar ve akvaryum ihtiyaçlarınız.</span></li><li><strong>Makul fiyat</strong><span>Malatya piyasasına göre uygun fiyatlar.</span></li></ul></section>
-<section><h2>Neler Bulursunuz?</h2><ul class="prods"><li>Akvaryum balıkları</li><li>Akvaryum malzemeleri</li><li>Kuş ve yemleri</li><li>Kedi ve köpek mamaları</li><li>Oyuncak ve aksesuar</li><li>Bakım ürünleri</li></ul></section>
-<section><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>08:30 – 22:00</td></tr><tr data-day="2"><th scope="row">Salı</th><td>08:30 – 22:00</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>08:30 – 22:00</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>08:30 – 22:00</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>08:30 – 22:00</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>08:30 – 22:00</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>10:00 – 22:00</td></tr></tbody></table></section>
-<section class="contact"><h2>Bize Uğrayın</h2><p>Hacıabdi Mah., Eser Apt., Paşaköşkü, Akbay Cad. 38B, Battalgazi / Malatya</p><p class="num">Tel: <a href="tel:+905453273411">0545 327 34 11</a></p><p class="rate">Google’da 4,5 puan · 32 yorum</p>
-<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=11286617354422524577" rel="noopener">Yol Tarifi Al</a></div></section>
-</main>
-</div>
-<footer translate="no">Tuana Petshop · Battalgazi, Malatya</footer>
+<div class="cta"><a class="btn fill" href="tel:+905453273411">Hemen Ara</a><a class="btn" href="https://wa.me/905453273411" rel="noopener">WhatsApp’tan Yaz</a></div></div>
+<div class="art"><svg class="scene" viewBox="0 0 420 380" role="img" aria-label="Akvaryum"><defs><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fd6e8"/><stop offset="1" stop-color="#0d7f96"/></linearGradient></defs>
+<rect x="10" y="20" width="400" height="340" rx="36" fill="url(#water)"/><circle cx="90" cy="90" r="8" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/><circle cx="110" cy="60" r="5" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/><circle cx="330" cy="120" r="9" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/><circle cx="350" cy="84" r="5" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/><circle cx="250" cy="50" r="6" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+<path d="M30 346q60-40 100-8t100-6 120-10 40 24v14H30z" fill="#e9d6a4"/>
+<g fill="none" stroke="#2f9d57" stroke-width="10" stroke-linecap="round"><path d="M70 346q-18-50 6-90t-4-60"/><path d="M96 346q14-40-6-70"/><path d="M350 346q18-60-6-100t6-70"/></g>
+<g transform="translate(40 80) scale(.95)"><g><path d="M26 100Q70 38 138 76L180 50 172 100 180 150 138 124Q70 162 26 100Z" fill="#ff8a3d"/>
+<path d="M78 66q-10 34 0 68M108 72q-8 28 0 56" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M84 60q20-30 48 6z" fill="#ffb27a"/><path d="M92 138q14 26 40-8z" fill="#ffb27a"/>
+<circle cx="52" cy="92" r="8" fill="#fff"/><circle cx="50" cy="92" r="4" fill="#1b1b1b" stroke="none"/>
+<path d="M28 104q6 4 12 0" stroke="#7a3b10" stroke-width="3" fill="none"/></g></g>
+<g transform="translate(250 140) scale(-.75 .75) translate(-200 0)"><g><path d="M26 100Q70 38 138 76L180 50 172 100 180 150 138 124Q70 162 26 100Z" fill="#ffd23f"/>
+<path d="M78 66q-10 34 0 68M108 72q-8 28 0 56" stroke="#1d6fa5" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M84 60q20-30 48 6z" fill="#ffe58a"/><path d="M92 138q14 26 40-8z" fill="#ffe58a"/>
+<circle cx="52" cy="92" r="8" fill="#fff"/><circle cx="50" cy="92" r="4" fill="#1b1b1b" stroke="none"/>
+<path d="M28 104q6 4 12 0" stroke="#7a3b10" stroke-width="3" fill="none"/></g></g>
+<g transform="translate(150 200) scale(.6)"><g><path d="M26 100Q70 38 138 76L180 50 172 100 180 150 138 124Q70 162 26 100Z" fill="#ff5fa2"/>
+<path d="M78 66q-10 34 0 68M108 72q-8 28 0 56" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M84 60q20-30 48 6z" fill="#ff9cc7"/><path d="M92 138q14 26 40-8z" fill="#ff9cc7"/>
+<circle cx="52" cy="92" r="8" fill="#fff"/><circle cx="50" cy="92" r="4" fill="#1b1b1b" stroke="none"/>
+<path d="M28 104q6 4 12 0" stroke="#7a3b10" stroke-width="3" fill="none"/></g></g></svg><img class="photo" src="hero.jpg" width="840" height="760" alt="Tuana Petshop" onerror="this.remove()"></div></div></div></div>
+<div class="wrap"><main id="icerik">
+<section id="urunler"><h2>Neler Bulursunuz?</h2><ul class="cats"><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g><path d="M26 100Q70 38 138 76L180 50 172 100 180 150 138 124Q70 162 26 100Z" fill="#ff8a3d"/>
+<path d="M78 66q-10 34 0 68M108 72q-8 28 0 56" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M84 60q20-30 48 6z" fill="#ffb27a"/><path d="M92 138q14 26 40-8z" fill="#ffb27a"/>
+<circle cx="52" cy="92" r="8" fill="#fff"/><circle cx="50" cy="92" r="4" fill="#1b1b1b" stroke="none"/>
+<path d="M28 104q6 4 12 0" stroke="#7a3b10" stroke-width="3" fill="none"/></g></svg></span><span class="nm">Akvaryum balıkları</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g><path d="M26 100Q70 38 138 76L180 50 172 100 180 150 138 124Q70 162 26 100Z" fill="#ff8a3d"/>
+<path d="M78 66q-10 34 0 68M108 72q-8 28 0 56" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M84 60q20-30 48 6z" fill="#ffb27a"/><path d="M92 138q14 26 40-8z" fill="#ffb27a"/>
+<circle cx="52" cy="92" r="8" fill="#fff"/><circle cx="50" cy="92" r="4" fill="#1b1b1b" stroke="none"/>
+<path d="M28 104q6 4 12 0" stroke="#7a3b10" stroke-width="3" fill="none"/></g></svg></span><span class="nm">Akvaryum malzemeleri</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g><polygon points="30,150 78,118 92,138 44,172" fill="#2e8b74"/>
+<ellipse cx="102" cy="120" rx="48" ry="40" fill="#42c6a0" transform="rotate(-20 102 120)"/>
+<ellipse cx="116" cy="132" rx="28" ry="26" fill="#fff3b0" stroke="none"/>
+<path d="M62 112q30-34 70-10q-20 40-62 40z" fill="#2e8b74"/>
+<circle cx="138" cy="82" r="28" fill="#ffe066"/>
+<path d="M112 76a28 28 0 0 1 52-10q-20-8-52 10z" fill="#42c6a0" stroke="none"/>
+<circle cx="136" cy="94" r="5" fill="#6a63d6" stroke="none"/>
+<circle cx="148" cy="78" r="5" fill="#fff"/><circle cx="149" cy="78" r="2.6" fill="#1c1c1c" stroke="none"/>
+<path d="M162 84q14 2 12 10q-8 4-14-4z" fill="#f2a03a"/>
+<path d="M106 158v14M122 156v16" stroke="#e08a2f" stroke-width="4" fill="none"/></g></svg></span><span class="nm">Kuş ve yemleri</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g><polygon points="38,76 52,18 94,52" fill="#c9ced3"/><polygon points="162,76 148,18 106,52" fill="#c9ced3"/>
+<polygon points="48,66 56,34 80,52" fill="#f4b6c2" stroke="none"/><polygon points="152,66 144,34 120,52" fill="#f4b6c2" stroke="none"/>
+<ellipse cx="100" cy="112" rx="66" ry="56" fill="#c9ced3"/>
+<path d="M100 58v16M84 62l4 14M116 62l-4 14" stroke="#6f757b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<ellipse cx="100" cy="132" rx="26" ry="18" fill="#ffffff" stroke="none"/>
+<ellipse cx="74" cy="106" rx="11" ry="13" fill="#7ac28a"/><ellipse cx="74" cy="106" rx="4.5" ry="10" fill="#1d1d1d" stroke="none"/>
+<ellipse cx="126" cy="106" rx="11" ry="13" fill="#7ac28a"/><ellipse cx="126" cy="106" rx="4.5" ry="10" fill="#1d1d1d" stroke="none"/>
+<circle cx="77" cy="101" r="2.5" fill="#fff" stroke="none"/><circle cx="129" cy="101" r="2.5" fill="#fff" stroke="none"/>
+<path d="M93 122h14l-7 8z" fill="#f08a9b" stroke="none"/>
+<path d="M100 130q-8 9-16 3M100 130q8 9 16 3" stroke="#6b4b4b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M62 126l-34-6M62 134l-34 4M138 126l34-6M138 134l34 4" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" fill="none"/></g></svg></span><span class="nm">Kedi ve köpek mamaları</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="56" fill="#ffc533"/><path d="M52 76q48 22 96 0M52 124q48-22 96 0" stroke="#e59a00" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="82" cy="78" r="8" fill="#fff" opacity=".5"/></svg></span><span class="nm">Oyuncak ve aksesuar</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#8fd3ff" stroke-width="6"><circle cx="82" cy="116" r="40"/><circle cx="146" cy="70" r="24"/><circle cx="140" cy="140" r="16"/></g><g fill="#fff" opacity=".8"><circle cx="68" cy="102" r="7"/><circle cx="138" cy="62" r="4"/></g></svg></span><span class="nm">Bakım ürünleri</span></li></ul></section>
+<section><h2>Neden Tuana?</h2><ul class="usp"><li><strong>Sağlıklı canlılar</strong><span>Hayvanlar bakımlı ve sağlıklı olarak teslim edilir.</span></li><li><strong>Balık ve akvaryum</strong><span>Canlı balıklar ve akvaryum ihtiyaçlarınız.</span></li><li><strong>Makul fiyat</strong><span>Malatya piyasasına göre uygun fiyatlar.</span></li></ul></section>
+<div class="two"><section id="saatler" class="card"><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>08:30 – 22:00</td></tr><tr data-day="2"><th scope="row">Salı</th><td>08:30 – 22:00</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>08:30 – 22:00</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>08:30 – 22:00</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>08:30 – 22:00</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>08:30 – 22:00</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>10:00 – 22:00</td></tr></tbody></table></section>
+<section id="iletisim" class="card contact"><h2>İletişim</h2><p>Hacıabdi Mah., Eser Apt., Paşaköşkü, Akbay Cad. 38B, Battalgazi / Malatya</p><p class="num">Tel: <a href="tel:+905453273411">0545 327 34 11</a></p><p class="rate">Google’da 4,5 puan · 32 yorum</p>
+<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=11286617354422524577" rel="noopener">Yol Tarifi Al</a></div></section></div></main>
+<footer translate="no">Tuana Petshop · Battalgazi, Malatya</footer></div>
 <nav class="dock" aria-label="Hızlı İletişim">
 <a class="btn fill" href="tel:+905453273411">Hemen Ara</a>
 <a class="btn" href="https://wa.me/905453273411" rel="noopener">WhatsApp’tan Yaz</a>

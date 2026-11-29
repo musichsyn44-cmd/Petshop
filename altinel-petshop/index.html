@@ -9,7 +9,7 @@
 <title>Altınel Petshop | Malatya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
@@ -34,60 +34,92 @@ ul{list-style:none;margin:0;padding:0}
 .demo{font-size:.8rem;text-align:center;padding:7px 14px;background:var(--ink);color:var(--bg)}
 @media (min-width:900px){.dock{display:none}body{padding-bottom:env(safe-area-inset-bottom,0px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
-:root{--bg:#fff4fb;--ink:#1e1b3a;--accent:#4a5a9c;--on-accent:#fff;--line:#1e1b3a;--pink:#ff71ce;--yellow:#ffce5c;--teal:#86ccca;--body:'Nunito',system-ui,sans-serif;--head:'Fredoka',system-ui,sans-serif;--r:12px;color-scheme:light}
-body{background-image:radial-gradient(rgba(255,113,206,.28) 2px,transparent 2.5px);background-size:26px 26px}
-.demo{background:#1e1b3a;color:#ffce5c}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px;position:relative}
-.hero{padding:52px 0 30px;position:relative}
-.tri{position:absolute;right:6px;top:30px;width:90px;height:90px;background:var(--yellow);clip-path:polygon(50% 0,0 100%,100% 100%);transform:rotate(15deg)}
-.sq{position:absolute;right:90px;top:90px;width:44px;height:44px;border:6px solid var(--teal);transform:rotate(15deg)}
-.zig{display:block;height:14px;width:140px;margin:0 0 16px;background:linear-gradient(135deg,var(--pink) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--pink) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(315deg,var(--pink) 25%,transparent 25%) 0 0/14px 14px,linear-gradient(45deg,var(--pink) 25%,transparent 25%) 0 0/14px 14px}
-.where{font-weight:800;margin-bottom:6px}
-h1{font-family:var(--head);font-weight:700;font-size:clamp(2.7rem,12vw,4.8rem);line-height:1;transform:rotate(-2deg);transform-origin:left center;max-width:9ch}
-.tag{margin-top:18px;font-size:1.15rem;font-weight:600;max-width:26ch}
-.status{display:inline-block;margin-top:16px;background:var(--yellow);padding:6px 14px;border-radius:999px;font-weight:800;border:2px dashed var(--ink)}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{border:3px solid var(--ink);color:var(--ink);background:#fff;box-shadow:4px 4px 0 var(--teal);border-radius:999px;font-weight:800}
-.btn.fill{background:var(--accent);color:#fff}
-.btn:active{box-shadow:none;transform:translate(4px,4px)}
-section{background:#fff;border:3px dashed var(--ink);border-radius:20px;padding:22px;margin-bottom:22px;box-shadow:8px 8px 0 var(--teal)}
-section:nth-of-type(2n){box-shadow:8px 8px 0 var(--pink)}
-section:nth-of-type(3n){box-shadow:8px 8px 0 var(--yellow)}
-h2{font-family:var(--head);font-weight:700;font-size:1.6rem;margin-bottom:12px;transform:rotate(-1deg);transform-origin:left center}
-.feats li{padding:12px 0;border-top:2px dotted var(--ink)}
-.feats li:first-child{border-top:0;padding-top:0}
-.feats strong{display:block;font-family:var(--head);font-size:1.15rem}
-.prods{display:flex;flex-wrap:wrap;gap:10px}
-.prods li{padding:8px 16px;border-radius:999px;font-weight:800;border:2px solid var(--ink)}
-.prods li:nth-child(3n+1){background:var(--pink)}
-.prods li:nth-child(3n+2){background:var(--yellow)}
-.prods li:nth-child(3n){background:var(--teal)}
+.art{position:relative;aspect-ratio:420/380;width:100%}.art .scene{width:100%;height:100%;display:block}.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+:root{--bg:#fff4fb;--ink:#1e1b3a;--accent:#4a5a9c;--on-accent:#fff;--line:#1e1b3a;--pink:#ff71ce;--yellow:#ffd45e;--teal:#86ccca;--body:'Nunito',system-ui,sans-serif;--head:'Fredoka',system-ui,sans-serif;--r:999px;color-scheme:light}
+.demo{background:#1e1b3a;color:#ffd45e}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-family:var(--head);font-weight:700;font-size:1.35rem;color:#c2288f}
+.links{display:none}
+.hero{display:grid;gap:10px;background:var(--pink);border:3px solid var(--ink);border-radius:34px;box-shadow:8px 8px 0 var(--ink);padding:26px 22px 10px;margin:14px 8px 0 0;overflow:hidden}
+.hero .art{max-width:420px;margin:0 auto}
+.where{font-weight:800}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(2.6rem,11vw,4.6rem);line-height:1;margin:6px 0 10px}
+.tag{font-size:1.15rem;font-weight:700;max-width:28ch}
+.status{display:inline-block;margin-top:14px;background:#fff;border:2px solid var(--ink);padding:6px 14px;border-radius:999px;font-weight:800}
+.status.on{color:#0a6a30}.status.off{color:#a3261e}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{border:3px solid var(--ink);color:var(--ink);background:#fff;box-shadow:4px 4px 0 var(--ink);font-weight:800}
+.btn.fill{background:var(--yellow);color:var(--ink);border-color:var(--ink)}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+h2{font-family:var(--head);font-weight:700;font-size:1.9rem;margin:40px 0 16px}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cat{border:3px solid var(--ink);border-radius:26px;padding:14px;text-align:center;box-shadow:5px 5px 0 var(--ink);background:var(--yellow)}
+.cat:nth-child(3n+2){background:var(--teal);transform:rotate(1.5deg)}
+.cat:nth-child(3n){background:#e9defc;transform:rotate(-1.5deg)}
+.cat:nth-child(3n+1){transform:rotate(-1deg)}
+.cat .ico{display:grid;place-items:center;height:92px}.cat svg{width:80px;height:80px}
+.cat .nm{font-family:var(--head);font-weight:700;line-height:1.15;display:block}
+.usp{display:grid;gap:14px}
+.usp li{background:#fff;border:3px dashed var(--ink);border-radius:24px;padding:18px 20px}
+.usp strong{display:block;font-family:var(--head);font-size:1.25rem}
+.two{display:grid;gap:18px;margin-top:40px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:28px;padding:22px;box-shadow:6px 6px 0 var(--teal)}
+.card h2{margin:0 0 12px;font-size:1.5rem}
 .hours th,.hours td{padding:10px 0;border-top:2px dotted var(--ink)}
 .hours tr:first-child th,.hours tr:first-child td{border-top:0}
 .hours td{text-align:right;font-weight:800}
 tr.today th,tr.today td{background:var(--yellow)}
-.rate{margin-top:10px;font-weight:800}
-.contact p{margin-bottom:10px}
-footer{padding:4px 0 40px;font-weight:800}
+.rate{font-weight:800;margin-top:8px}.contact p{margin-bottom:8px}
+footer{padding:26px 0 40px;font-weight:800}
+@media (min-width:900px){.links{display:flex;gap:26px;font-weight:800}.links a{text-decoration:none}
+ .hero{grid-template-columns:1.1fr .9fr;align-items:center;padding:40px 48px 24px}.hero .art{margin:0;max-width:none}
+ .cats{grid-template-columns:repeat(3,1fr)}.usp{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 </style>
 </head>
-<body>
-<a class="skip" href="#icerik">Ana İçeriğe Geç</a><div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
+<body><a class="skip" href="#icerik">Ana İçeriğe Geç</a><div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
 <div class="wrap">
-<header class="hero"><span class="tri" aria-hidden="true"></span><span class="sq" aria-hidden="true"></span><span class="zig" aria-hidden="true"></span>
-<p class="where">Yeşilyurt, Malatya</p><h1 translate="no">Altınel Petshop</h1><p class="tag">Mahallenizin güvenilir petshopu.</p>
+<header class="top"><span class="brand" translate="no">Altınel Petshop</span><nav class="links" aria-label="Sayfa Bölümleri"><a href="#urunler">Ürünler</a><a href="#saatler">Saatler</a><a href="#iletisim">İletişim</a></nav><a class="btn fill" href="tel:+905373902722">Ara</a></header>
+<div class="hero"><div><p class="where">Yeşilyurt, Malatya</p><h1 translate="no">Altınel Petshop</h1><p class="tag">Mahallenizin güvenilir petshopu.</p>
 <p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri aşağıda</p>
-<div class="cta"><a class="btn fill" href="tel:+905373902722">Hemen Ara</a><a class="btn" href="https://wa.me/905373902722" rel="noopener">WhatsApp’tan Yaz</a></div></header>
+<div class="cta"><a class="btn fill" href="tel:+905373902722">Hemen Ara</a><a class="btn" href="https://wa.me/905373902722" rel="noopener">WhatsApp’tan Yaz</a></div></div>
+<div class="art"><svg class="scene" viewBox="0 0 420 380" role="img" aria-label="Muhabbet kuşu"><circle cx="210" cy="190" r="168" fill="#ffd45e"/><circle cx="210" cy="190" r="120" fill="#fff4fb"/><g transform="translate(60 290)"><circle r="6" fill="#ffd45e"/><ellipse cx="0" cy="-11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="11" cy="0" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="0" cy="11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="-11" cy="0" rx="8" ry="8" fill="#ff71ce"/><circle r="6" fill="#ffd45e"/></g><g transform="translate(360 300)"><circle r="6" fill="#ffd45e"/><ellipse cx="0" cy="-11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="11" cy="0" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="0" cy="11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="-11" cy="0" rx="8" ry="8" fill="#ff71ce"/><circle r="6" fill="#ffd45e"/></g><g transform="translate(70 80)"><circle r="6" fill="#ffd45e"/><ellipse cx="0" cy="-11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="11" cy="0" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="0" cy="11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="-11" cy="0" rx="8" ry="8" fill="#ff71ce"/><circle r="6" fill="#ffd45e"/></g><g transform="translate(350 80)"><circle r="6" fill="#ffd45e"/><ellipse cx="0" cy="-11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="11" cy="0" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="0" cy="11" rx="8" ry="8" fill="#ff71ce"/><ellipse cx="-11" cy="0" rx="8" ry="8" fill="#ff71ce"/><circle r="6" fill="#ffd45e"/></g>
+<g transform="translate(40 40) scale(1.7)"><g><rect x="30" y="168" width="150" height="9" rx="4.5" fill="#8a5a33" stroke="none"/><polygon points="30,150 78,118 92,138 44,172" fill="#3a8fc0"/>
+<ellipse cx="102" cy="120" rx="48" ry="40" fill="#5ec8e5" transform="rotate(-20 102 120)"/>
+<ellipse cx="116" cy="132" rx="28" ry="26" fill="#fff7c2" stroke="none"/>
+<path d="M62 112q30-34 70-10q-20 40-62 40z" fill="#3a8fc0"/>
+<circle cx="138" cy="82" r="28" fill="#ffe066"/>
+<path d="M112 76a28 28 0 0 1 52-10q-20-8-52 10z" fill="#5ec8e5" stroke="none"/>
+<circle cx="136" cy="94" r="5" fill="#6a63d6" stroke="none"/>
+<circle cx="148" cy="78" r="5" fill="#fff"/><circle cx="149" cy="78" r="2.6" fill="#1c1c1c" stroke="none"/>
+<path d="M162 84q14 2 12 10q-8 4-14-4z" fill="#f2a03a"/>
+<path d="M106 158v14M122 156v16" stroke="#e08a2f" stroke-width="4" fill="none"/></g></g></svg><img class="photo" src="hero.jpg" width="840" height="760" alt="Altınel Petshop" onerror="this.remove()"></div></div>
 <main id="icerik">
-<section><h2>Neden Biz?</h2><ul class="feats"><li><strong>Muhabbet kuşları</strong><span>Sağlıklı ve bakımlı kuşlar.</span></li><li><strong>Güler yüzlü hizmet</strong><span>Sorularınız için uğramanız yeterli.</span></li><li><strong>Uygun fiyat</strong><span>İhtiyacınız olan ürünler makul fiyatla.</span></li></ul></section>
-<section><h2>Neler Var?</h2><ul class="prods"><li>Muhabbet kuşu ve kafes</li><li>Yem ve vitaminler</li><li>Kedi ve köpek mamaları</li><li>Tasma ve oyuncak</li><li>Bakım ürünleri</li><li>Aksesuar</li></ul></section>
-<section><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>09:00 – 20:30</td></tr><tr data-day="2"><th scope="row">Salı</th><td>09:00 – 20:30</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>09:00 – 20:30</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>09:00 – 20:30</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>09:00 – 20:30</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>09:00 – 20:30</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>09:00 – 20:00</td></tr></tbody></table></section>
-<section class="contact"><h2>Adres</h2><p>Özalper Mah., Müjde Sok. No:2A, Yeşilyurt / Malatya</p><p class="num">Tel: <a href="tel:+905373902722">0537 390 27 22</a></p><p class="rate"></p>
-<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=6415718980465090400" rel="noopener">Yol Tarifi Al</a></div></section>
-</main>
-<footer translate="no">Altınel Petshop · Yeşilyurt, Malatya</footer>
-</div>
+<section id="urunler"><h2>Neler Var?</h2><ul class="cats"><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g><polygon points="30,150 78,118 92,138 44,172" fill="#2e8b74"/>
+<ellipse cx="102" cy="120" rx="48" ry="40" fill="#5ec8e5" transform="rotate(-20 102 120)"/>
+<ellipse cx="116" cy="132" rx="28" ry="26" fill="#fff3b0" stroke="none"/>
+<path d="M62 112q30-34 70-10q-20 40-62 40z" fill="#2e8b74"/>
+<circle cx="138" cy="82" r="28" fill="#ffe066"/>
+<path d="M112 76a28 28 0 0 1 52-10q-20-8-52 10z" fill="#5ec8e5" stroke="none"/>
+<circle cx="136" cy="94" r="5" fill="#6a63d6" stroke="none"/>
+<circle cx="148" cy="78" r="5" fill="#fff"/><circle cx="149" cy="78" r="2.6" fill="#1c1c1c" stroke="none"/>
+<path d="M162 84q14 2 12 10q-8 4-14-4z" fill="#f2a03a"/>
+<path d="M106 158v14M122 156v16" stroke="#e08a2f" stroke-width="4" fill="none"/></g></svg></span><span class="nm">Muhabbet kuşu ve kafes</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="104" rx="72" ry="16" fill="#ffb0e6"/><circle cx="70" cy="96" r="7" fill="#8a5a33"/><circle cx="90" cy="90" r="7" fill="#8a5a33"/><circle cx="112" cy="92" r="7" fill="#8a5a33"/><circle cx="132" cy="97" r="7" fill="#8a5a33"/><circle cx="100" cy="100" r="7" fill="#8a5a33"/><circle cx="80" cy="102" r="7" fill="#8a5a33"/><circle cx="122" cy="102" r="7" fill="#8a5a33"/><path d="M28 104h144q-6 54-72 58t-72-58z" fill="#ff71ce"/><ellipse cx="100" cy="104" rx="72" ry="16" fill="none" stroke="#ffb0e6" stroke-width="4"/></svg></span><span class="nm">Yem ve vitaminler</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g><polygon points="38,76 52,18 94,52" fill="#c9ced3"/><polygon points="162,76 148,18 106,52" fill="#c9ced3"/>
+<polygon points="48,66 56,34 80,52" fill="#f4b6c2" stroke="none"/><polygon points="152,66 144,34 120,52" fill="#f4b6c2" stroke="none"/>
+<ellipse cx="100" cy="112" rx="66" ry="56" fill="#c9ced3"/>
+<path d="M100 58v16M84 62l4 14M116 62l-4 14" stroke="#6f757b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<ellipse cx="100" cy="132" rx="26" ry="18" fill="#ffffff" stroke="none"/>
+<ellipse cx="74" cy="106" rx="11" ry="13" fill="#7ac28a"/><ellipse cx="74" cy="106" rx="4.5" ry="10" fill="#1d1d1d" stroke="none"/>
+<ellipse cx="126" cy="106" rx="11" ry="13" fill="#7ac28a"/><ellipse cx="126" cy="106" rx="4.5" ry="10" fill="#1d1d1d" stroke="none"/>
+<circle cx="77" cy="101" r="2.5" fill="#fff" stroke="none"/><circle cx="129" cy="101" r="2.5" fill="#fff" stroke="none"/>
+<path d="M93 122h14l-7 8z" fill="#f08a9b" stroke="none"/>
+<path d="M100 130q-8 9-16 3M100 130q8 9 16 3" stroke="#6b4b4b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M62 126l-34-6M62 134l-34 4M138 126l34-6M138 134l34 4" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" fill="none"/></g></svg></span><span class="nm">Kedi ve köpek mamaları</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="56" fill="#ff71ce"/><path d="M52 76q48 22 96 0M52 124q48-22 96 0" stroke="#e59a00" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="82" cy="78" r="8" fill="#fff" opacity=".5"/></svg></span><span class="nm">Tasma ve oyuncak</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#8fd3ff" stroke-width="6"><circle cx="82" cy="116" r="40"/><circle cx="146" cy="70" r="24"/><circle cx="140" cy="140" r="16"/></g><g fill="#fff" opacity=".8"><circle cx="68" cy="102" r="7"/><circle cx="138" cy="62" r="4"/></g></svg></span><span class="nm">Bakım ürünleri</span></li><li class="cat"><span class="ico"><svg class="" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="56" fill="#ff71ce"/><path d="M52 76q48 22 96 0M52 124q48-22 96 0" stroke="#e59a00" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="82" cy="78" r="8" fill="#fff" opacity=".5"/></svg></span><span class="nm">Aksesuar</span></li></ul></section>
+<section><h2>Neden Biz?</h2><ul class="usp"><li><strong>Muhabbet kuşları</strong><span>Sağlıklı ve bakımlı kuşlar.</span></li><li><strong>Güler yüzlü hizmet</strong><span>Sorularınız için uğramanız yeterli.</span></li><li><strong>Uygun fiyat</strong><span>İhtiyacınız olan ürünler makul fiyatla.</span></li></ul></section>
+<div class="two"><section id="saatler" class="card"><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>09:00 – 20:30</td></tr><tr data-day="2"><th scope="row">Salı</th><td>09:00 – 20:30</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>09:00 – 20:30</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>09:00 – 20:30</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>09:00 – 20:30</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>09:00 – 20:30</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>09:00 – 20:00</td></tr></tbody></table></section>
+<section id="iletisim" class="card contact"><h2>Adres</h2><p>Özalper Mah., Müjde Sok. No:2A, Yeşilyurt / Malatya</p><p class="num">Tel: <a href="tel:+905373902722">0537 390 27 22</a></p><p class="rate"></p>
+<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=6415718980465090400" rel="noopener">Yol Tarifi Al</a></div></section></div></main>
+<footer translate="no">Altınel Petshop · Yeşilyurt, Malatya</footer></div>
 <nav class="dock" aria-label="Hızlı İletişim">
 <a class="btn fill" href="tel:+905373902722">Hemen Ara</a>
 <a class="btn" href="https://wa.me/905373902722" rel="noopener">WhatsApp’tan Yaz</a>
