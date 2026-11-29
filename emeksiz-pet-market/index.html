@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f3f5f0">
+<meta name="theme-color" content="#ffffff">
 <title>Emeksiz Pet Market | Malatya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@500;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
@@ -35,48 +35,50 @@ ul{list-style:none;margin:0;padding:0}
 @media (min-width:900px){.dock{display:none}body{padding-bottom:env(safe-area-inset-bottom,0px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-:root{--bg:#f3f5f0;--ink:#17231a;--accent:#1f5a35;--on-accent:#fff;--line:#c9d2c4;--body:'Source Sans 3',system-ui,sans-serif;--head:'Newsreader',Georgia,serif;--r:2px;color-scheme:light}
-.demo{background:#1f5a35;color:#f3f5f0}
-.wrap{max-width:680px;margin:0 auto;padding:0 22px}
-.mast{padding:44px 0 28px;border-bottom:3px double var(--ink)}
-.where{font-size:.95rem;color:#4b5b4f;margin-bottom:14px;letter-spacing:.02em}
-h1{font-family:var(--head);font-weight:600;font-size:clamp(2.7rem,12vw,4.8rem);line-height:1;letter-spacing:-.02em}
-.tag{font-family:var(--head);font-style:italic;font-size:1.3rem;margin-top:16px;color:#2e4034}
-.status{margin-top:20px;font-weight:600}
-.status.on{color:#1f7a3f}.status.off{color:#a23b2f}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-section{padding:34px 0;border-bottom:1px solid var(--line)}
-h2{font-family:var(--head);font-weight:600;font-size:1.7rem;margin-bottom:16px}
-.feats li{margin-bottom:16px}
-.feats strong{font-family:var(--head);font-size:1.15rem;display:block}
-.feats span{color:#3a4a3e}
-.prods{columns:2;column-gap:28px}
-.prods li{padding:8px 0;border-bottom:1px dotted var(--line);break-inside:avoid}
-tr.today th,tr.today td{color:var(--accent);font-weight:700}
-.hours th,.hours td{padding:10px 0;border-bottom:1px dotted #9aa896}
-.hours td{text-align:right}
-.rate{font-family:var(--head);font-size:1.25rem}
-.contact p{margin-bottom:12px}
-footer{padding:26px 0 40px;font-size:.88rem;color:#4b5b4f}
+:root{--bg:#fff;--ink:#000;--accent:#166534;--on-accent:#fff;--line:#000;--soft:#eef3ee;--body:'Merriweather',Georgia,serif;--head:'Public Sans',system-ui,sans-serif;--r:0px;color-scheme:light}
+.demo{background:#166534;color:#fff;font-family:var(--head)}
+.sheet{max-width:1080px;margin:0 auto;padding:0 20px}
+.mast{padding:30px 0 22px;border-bottom:6px solid #000}
+.where{font-family:var(--head);font-weight:500;color:#444;margin-bottom:6px}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(2.8rem,12vw,6.2rem);line-height:.95;letter-spacing:-.035em}
+.status{font-family:var(--head);font-weight:800;margin-top:14px}
+.status.on{color:#166534}.status.off{color:#b3261e}
+.grid{display:grid;gap:0 36px;grid-template-areas:"quote" "story" "shelf" "hours" "visit"}
+.quote{grid-area:quote;margin:28px 0;padding:6px 0 6px 20px;border-left:8px solid var(--accent);font-size:clamp(1.4rem,4.6vw,2.1rem);line-height:1.3;font-weight:700;font-style:italic}
+.story{grid-area:story}.shelf{grid-area:shelf}.hrs{grid-area:hours}.visit{grid-area:visit}
+section{padding:24px 0;border-top:3px solid #000}
+h2{font-family:var(--head);font-weight:800;font-size:1.3rem;margin-bottom:14px}
+.feats li{margin-bottom:18px;break-inside:avoid}
+.feats strong{display:block;font-family:var(--head);font-weight:800}
+.feats span{display:block}
+.feats li:first-child span::first-letter{float:left;font-family:var(--head);font-weight:800;font-size:4em;line-height:.8;padding:6px 10px 0 0;color:var(--accent)}
+.prods li{padding:9px 0;border-bottom:1px solid #bbb}
+.hours th,.hours td{padding:9px 0;border-bottom:1px solid #bbb;font-family:var(--head)}
+.hours td{text-align:right;font-weight:500}
+tr.today th,tr.today td{color:var(--accent);font-weight:800}
+.visit p{margin-bottom:10px}
+.rate{font-family:var(--head);font-weight:800}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{font-family:var(--head);border-radius:0}
+footer{border-top:6px solid #000;margin-top:20px;padding:16px 0 36px;font-family:var(--head);font-size:.9rem}
+@media (min-width:900px){
+ .grid{grid-template-columns:1.6fr 1fr;grid-template-areas:"quote quote" "story shelf" "story hours" "visit hours"}
+ .feats{column-count:1}
+ .quote{margin:34px 0}
+}
 </style>
 </head>
 <body>
-<a class="skip" href="#icerik">Ana İçeriğe Geç</a>
-<div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
-<div class="wrap">
-<header class="mast">
-<p class="where">Battalgazi, Malatya</p>
-<h1 translate="no">Emeksiz Pet Market</h1>
-<p class="tag">Kuşundan mamasına, evcil dostunuzun ihtiyacı olan her şey tek adreste.</p>
-<p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri aşağıda</p>
-<div class="cta"><a class="btn fill" href="tel:+905451531316">Hemen Ara</a><a class="btn" href="https://maps.google.com/?cid=10311968994764768437" rel="noopener">Yol Tarifi</a></div>
-</header>
-<main id="icerik">
-<section><h2>Neden Bizi Seçmelisiniz?</h2><ul class="feats"><li><strong>Kuş sevenlerin adresi</strong><span>Kuş çeşitleri ve bakımı hakkında bilgi alabileceğiniz bir ekip.</span></li><li><strong>Her şey tek yerde</strong><span>Kuş, kedi, köpek ve diğer evcil hayvanlar için ürünler.</span></li><li><strong>Haftanın yedi günü açık</strong><span>Her gün 08:00 ile 21:00 arasındayız.</span></li></ul></section>
-<section><h2>Rafımızda Neler Var?</h2><ul class="prods"><li>Kuş ve kafes çeşitleri</li><li>Kuş yemi ve vitaminler</li><li>Kedi mamaları</li><li>Köpek mamaları</li><li>Tasma ve oyuncaklar</li><li>Bakım ürünleri</li></ul></section>
-<section><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>08:00 – 21:00</td></tr><tr data-day="2"><th scope="row">Salı</th><td>08:00 – 21:00</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>08:00 – 21:00</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>08:00 – 21:00</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>08:00 – 21:00</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>08:00 – 21:00</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>08:00 – 21:00</td></tr></tbody></table></section>
-<section class="contact"><h2>İletişim</h2><p>Cevherizade Mah., Emeksiz Cad. No:71, Battalgazi / Malatya</p><p class="num">Tel: <a href="tel:+905451531316">0545 153 13 16</a></p><p class="rate">Google’da 4,4 puan · 331 yorum</p>
-<div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=10311968994764768437" rel="noopener">Haritada Aç</a><a class="btn" href="https://wa.me/905451531316" rel="noopener">WhatsApp’tan Yaz</a></div></section>
+<a class="skip" href="#icerik">Ana İçeriğe Geç</a><div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
+<div class="sheet">
+<header class="mast"><p class="where">Battalgazi, Malatya</p><h1 translate="no">Emeksiz Pet Market</h1><p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri aşağıda</p></header>
+<main id="icerik" class="grid">
+<blockquote class="quote">Kuşundan mamasına, evcil dostunuzun ihtiyacı olan her şey tek adreste.</blockquote>
+<section class="story"><h2>Neden Bizi Seçmelisiniz?</h2><ul class="feats"><li><strong>Kuş sevenlerin adresi</strong><span>Kuş çeşitleri ve bakımı hakkında bilgi alabileceğiniz bir ekip.</span></li><li><strong>Her şey tek yerde</strong><span>Kuş, kedi, köpek ve diğer evcil hayvanlar için ürünler.</span></li><li><strong>Haftanın yedi günü açık</strong><span>Her gün 08:00 ile 21:00 arasındayız.</span></li></ul></section>
+<section class="shelf"><h2>Rafımızda Neler Var?</h2><ul class="prods"><li>Kuş ve kafes çeşitleri</li><li>Kuş yemi ve vitaminler</li><li>Kedi mamaları</li><li>Köpek mamaları</li><li>Tasma ve oyuncaklar</li><li>Bakım ürünleri</li></ul></section>
+<section class="hrs"><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>08:00 – 21:00</td></tr><tr data-day="2"><th scope="row">Salı</th><td>08:00 – 21:00</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>08:00 – 21:00</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>08:00 – 21:00</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>08:00 – 21:00</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>08:00 – 21:00</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>08:00 – 21:00</td></tr></tbody></table></section>
+<section class="visit"><h2>Bize Uğrayın</h2><p>Cevherizade Mah., Emeksiz Cad. No:71, Battalgazi / Malatya</p><p class="num">Tel: <a href="tel:+905451531316">0545 153 13 16</a></p><p class="rate">Google’da 4,4 puan · 331 yorum</p>
+<div class="cta"><a class="btn fill" href="tel:+905451531316">Hemen Ara</a><a class="btn" href="https://maps.google.com/?cid=10311968994764768437" rel="noopener">Yol Tarifi Al</a></div></section>
 </main>
 <footer translate="no">Emeksiz Pet Market · Battalgazi, Malatya</footer>
 </div>

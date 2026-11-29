@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#ffe14d">
+<meta name="theme-color" content="#fff4fb">
 <title>Altınel Petshop | Malatya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 12px)}
@@ -35,51 +35,55 @@ ul{list-style:none;margin:0;padding:0}
 @media (min-width:900px){.dock{display:none}body{padding-bottom:env(safe-area-inset-bottom,0px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-:root{--bg:#ffe14d;--ink:#111;--accent:#6d28d9;--on-accent:#fff;--line:#111;--body:'Bricolage Grotesque',system-ui,sans-serif;--r:0px;--focus:#6d28d9;color-scheme:light}
-.demo{background:#111;color:#ffe14d}
-.wrap{max-width:720px;margin:0 auto;padding:22px 18px}
-.box{background:#fff;border:3px solid #111;box-shadow:6px 6px 0 #111;padding:20px;margin-bottom:26px}
-.box.hero{background:#fff;padding:26px 22px}
-.where{font-weight:700;margin-bottom:8px}
-h1{font-weight:800;font-size:clamp(2.6rem,12vw,4.6rem);line-height:.98;letter-spacing:-.03em}
-.tag{margin-top:14px;font-size:1.15rem;font-weight:500}
-.status{display:inline-block;margin-top:16px;border:3px solid #111;padding:4px 12px;font-weight:700;background:#ffe14d}
-.status.on{background:#9ff0b2}.status.off{background:#ffb3ab}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.btn{border:3px solid #111;color:#111;box-shadow:4px 4px 0 #111}
+:root{--bg:#fff4fb;--ink:#1e1b3a;--accent:#4a5a9c;--on-accent:#fff;--line:#1e1b3a;--pink:#ff71ce;--yellow:#ffce5c;--teal:#86ccca;--body:'Nunito',system-ui,sans-serif;--head:'Fredoka',system-ui,sans-serif;--r:12px;color-scheme:light}
+body{background-image:radial-gradient(rgba(255,113,206,.28) 2px,transparent 2.5px);background-size:26px 26px}
+.demo{background:#1e1b3a;color:#ffce5c}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px;position:relative}
+.hero{padding:52px 0 30px;position:relative}
+.tri{position:absolute;right:6px;top:30px;width:90px;height:90px;background:var(--yellow);clip-path:polygon(50% 0,0 100%,100% 100%);transform:rotate(15deg)}
+.sq{position:absolute;right:90px;top:90px;width:44px;height:44px;border:6px solid var(--teal);transform:rotate(15deg)}
+.zig{display:block;height:14px;width:140px;margin:0 0 16px;background:linear-gradient(135deg,var(--pink) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--pink) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(315deg,var(--pink) 25%,transparent 25%) 0 0/14px 14px,linear-gradient(45deg,var(--pink) 25%,transparent 25%) 0 0/14px 14px}
+.where{font-weight:800;margin-bottom:6px}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(2.7rem,12vw,4.8rem);line-height:1;transform:rotate(-2deg);transform-origin:left center;max-width:9ch}
+.tag{margin-top:18px;font-size:1.15rem;font-weight:600;max-width:26ch}
+.status{display:inline-block;margin-top:16px;background:var(--yellow);padding:6px 14px;border-radius:999px;font-weight:800;border:2px dashed var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{border:3px solid var(--ink);color:var(--ink);background:#fff;box-shadow:4px 4px 0 var(--teal);border-radius:999px;font-weight:800}
 .btn.fill{background:var(--accent);color:#fff}
-.btn:active{box-shadow:0 0 0 #111;transform:translate(4px,4px)}
-h2{font-weight:800;font-size:1.7rem;margin-bottom:14px}
-.feats li{padding:12px 0;border-top:3px solid #111}
+.btn:active{box-shadow:none;transform:translate(4px,4px)}
+section{background:#fff;border:3px dashed var(--ink);border-radius:20px;padding:22px;margin-bottom:22px;box-shadow:8px 8px 0 var(--teal)}
+section:nth-of-type(2n){box-shadow:8px 8px 0 var(--pink)}
+section:nth-of-type(3n){box-shadow:8px 8px 0 var(--yellow)}
+h2{font-family:var(--head);font-weight:700;font-size:1.6rem;margin-bottom:12px;transform:rotate(-1deg);transform-origin:left center}
+.feats li{padding:12px 0;border-top:2px dotted var(--ink)}
 .feats li:first-child{border-top:0;padding-top:0}
-.feats strong{display:block;font-size:1.15rem}
+.feats strong{display:block;font-family:var(--head);font-size:1.15rem}
 .prods{display:flex;flex-wrap:wrap;gap:10px}
-.prods li{border:3px solid #111;padding:8px 14px;font-weight:700;background:#e9defc}
-.hours th,.hours td{padding:10px 0;border-top:2px solid #111}
+.prods li{padding:8px 16px;border-radius:999px;font-weight:800;border:2px solid var(--ink)}
+.prods li:nth-child(3n+1){background:var(--pink)}
+.prods li:nth-child(3n+2){background:var(--yellow)}
+.prods li:nth-child(3n){background:var(--teal)}
+.hours th,.hours td{padding:10px 0;border-top:2px dotted var(--ink)}
 .hours tr:first-child th,.hours tr:first-child td{border-top:0}
-.hours td{text-align:right;font-weight:700}
-tr.today th,tr.today td{background:#ffe14d}
-.rate{margin-top:12px;font-weight:700}
+.hours td{text-align:right;font-weight:800}
+tr.today th,tr.today td{background:var(--yellow)}
+.rate{margin-top:10px;font-weight:800}
 .contact p{margin-bottom:10px}
-footer{padding:4px 0 36px;font-weight:700}
+footer{padding:4px 0 40px;font-weight:800}
 </style>
 </head>
 <body>
-<a class="skip" href="#icerik">Ana İçeriğe Geç</a>
-<div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
+<a class="skip" href="#icerik">Ana İçeriğe Geç</a><div class="demo">Örnek tasarım · İçerik dükkanınıza göre hazırlanır</div>
 <div class="wrap">
-<header class="box hero">
-<p class="where">Yeşilyurt, Malatya</p>
-<h1 translate="no">Altınel Petshop</h1>
-<p class="tag">Mahallenizin güvenilir petshopu.</p>
+<header class="hero"><span class="tri" aria-hidden="true"></span><span class="sq" aria-hidden="true"></span><span class="zig" aria-hidden="true"></span>
+<p class="where">Yeşilyurt, Malatya</p><h1 translate="no">Altınel Petshop</h1><p class="tag">Mahallenizin güvenilir petshopu.</p>
 <p id="status" class="status" role="status" aria-live="polite">Çalışma saatleri aşağıda</p>
-<div class="cta"><a class="btn fill" href="tel:+905373902722">Hemen Ara</a><a class="btn" href="https://wa.me/905373902722" rel="noopener">WhatsApp’tan Yaz</a></div>
-</header>
+<div class="cta"><a class="btn fill" href="tel:+905373902722">Hemen Ara</a><a class="btn" href="https://wa.me/905373902722" rel="noopener">WhatsApp’tan Yaz</a></div></header>
 <main id="icerik">
-<section class="box"><h2>Neden Biz?</h2><ul class="feats"><li><strong>Muhabbet kuşları</strong><span>Sağlıklı ve bakımlı kuşlar.</span></li><li><strong>Güler yüzlü hizmet</strong><span>Sorularınız için uğramanız yeterli.</span></li><li><strong>Uygun fiyat</strong><span>İhtiyacınız olan ürünler makul fiyatla.</span></li></ul></section>
-<section class="box"><h2>Neler Var?</h2><ul class="prods"><li>Muhabbet kuşu ve kafes</li><li>Yem ve vitaminler</li><li>Kedi ve köpek mamaları</li><li>Tasma ve oyuncak</li><li>Bakım ürünleri</li><li>Aksesuar</li></ul></section>
-<section class="box"><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>09:00 – 20:30</td></tr><tr data-day="2"><th scope="row">Salı</th><td>09:00 – 20:30</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>09:00 – 20:30</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>09:00 – 20:30</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>09:00 – 20:30</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>09:00 – 20:30</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>09:00 – 20:00</td></tr></tbody></table></section>
-<section class="box contact"><h2>Adres</h2><p>Özalper Mah., Müjde Sok. No:2A, Yeşilyurt / Malatya</p><p class="num">Tel: <a href="tel:+905373902722">0537 390 27 22</a></p><p class="rate"></p>
+<section><h2>Neden Biz?</h2><ul class="feats"><li><strong>Muhabbet kuşları</strong><span>Sağlıklı ve bakımlı kuşlar.</span></li><li><strong>Güler yüzlü hizmet</strong><span>Sorularınız için uğramanız yeterli.</span></li><li><strong>Uygun fiyat</strong><span>İhtiyacınız olan ürünler makul fiyatla.</span></li></ul></section>
+<section><h2>Neler Var?</h2><ul class="prods"><li>Muhabbet kuşu ve kafes</li><li>Yem ve vitaminler</li><li>Kedi ve köpek mamaları</li><li>Tasma ve oyuncak</li><li>Bakım ürünleri</li><li>Aksesuar</li></ul></section>
+<section><h2>Çalışma Saatleri</h2><table class="hours"><tbody><tr data-day="1"><th scope="row">Pazartesi</th><td>09:00 – 20:30</td></tr><tr data-day="2"><th scope="row">Salı</th><td>09:00 – 20:30</td></tr><tr data-day="3"><th scope="row">Çarşamba</th><td>09:00 – 20:30</td></tr><tr data-day="4"><th scope="row">Perşembe</th><td>09:00 – 20:30</td></tr><tr data-day="5"><th scope="row">Cuma</th><td>09:00 – 20:30</td></tr><tr data-day="6"><th scope="row">Cumartesi</th><td>09:00 – 20:30</td></tr><tr data-day="0"><th scope="row">Pazar</th><td>09:00 – 20:00</td></tr></tbody></table></section>
+<section class="contact"><h2>Adres</h2><p>Özalper Mah., Müjde Sok. No:2A, Yeşilyurt / Malatya</p><p class="num">Tel: <a href="tel:+905373902722">0537 390 27 22</a></p><p class="rate"></p>
 <div class="cta"><a class="btn fill" href="https://maps.google.com/?cid=6415718980465090400" rel="noopener">Yol Tarifi Al</a></div></section>
 </main>
 <footer translate="no">Altınel Petshop · Yeşilyurt, Malatya</footer>
